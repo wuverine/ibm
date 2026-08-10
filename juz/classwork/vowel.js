@@ -3,7 +3,7 @@ function vow(s)
     let x = s.split("");
     for(let i = 0 ; i < x.length ; i++)
     {
-        if(["a","e","i","o","u"].includes(x[i]))
+        if(["a","e","i","o","u"].includes(x[i]))  
         {
             console.log(x[i]);
         }
